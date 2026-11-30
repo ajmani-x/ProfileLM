@@ -1,0 +1,402 @@
+[
+    {
+        "question": "Who developed FollowUpOS?",
+        "answer": "FollowUpOS is one of the projects built by Aryan Ajmani."
+    },
+    {
+        "question": "Has Aryan built FollowUpOS?",
+        "answer": "FollowUpOS is one of the projects built by Aryan Ajmani."
+    },
+    {
+        "question": "What is Aryan's salary?",
+        "answer": "I do not have this information about Aryan Ajmani."
+    },
+    {
+        "question": "Which institute does Aryan attend?",
+        "answer": "Aryan Ajmani studies at Jaypee Institute of Information Technology, Noida."
+    },
+    {
+        "question": "What is Aryan's career goal?",
+        "answer": "Aryan aims to work as a Generative AI or LLM Engineer."
+    },
+    {
+        "question": "Does Aryan know LangChain?",
+        "answer": "Yes, Aryan uses LangChain to build RAG applications and LLM-powered systems."
+    },
+    {
+        "question": "Tell me about Aryan Ajmani.",
+        "answer": "Aryan Ajmani is a Computer Science and Engineering student at JIIT Noida, interested in Generative AI and large language models."
+    },
+    {
+        "question": "What hackathons has Aryan participated in?",
+        "answer": "Aryan was a finalist at Paranox 2.0 and HackWithMAIT."
+    },
+    {
+        "question": "When will Aryan graduate?",
+        "answer": "Aryan Ajmani is expected to graduate in 2028."
+    },
+    {
+        "question": "Where does Aryan publish his code?",
+        "answer": "Aryan's GitHub username is ajmani-x and his profile is https://github.com/ajmani-x."
+    },
+    {
+        "question": "Which hackathons has Aryan reached the finals of?",
+        "answer": "Aryan was a finalist at Paranox 2.0 and HackWithMAIT."
+    },
+    {
+        "question": "What degree is Aryan pursuing?",
+        "answer": "Aryan is pursuing a B.Tech in Computer Science and Engineering."
+    },
+    {
+        "question": "Which vector databases does Aryan use?",
+        "answer": "Aryan has worked with ChromaDB and Supabase with pgvector."
+    },
+    {
+        "question": "Has Aryan worked with ChromaDB?",
+        "answer": "Aryan has worked with ChromaDB and Supabase with pgvector."
+    },
+    {
+        "question": "Has Aryan been a hackathon finalist?",
+        "answer": "Aryan was a finalist at Paranox 2.0 and HackWithMAIT."
+    },
+    {
+        "question": "What AI projects has Aryan built?",
+        "answer": "Aryan has built VoiceRAG-AI, FollowUpOS, InsightPDF and a Persona-Adaptive Customer Support Agent."
+    },
+    {
+        "question": "Tell me about Aryan's project portfolio.",
+        "answer": "Aryan has built VoiceRAG-AI, FollowUpOS, InsightPDF and a Persona-Adaptive Customer Support Agent."
+    },
+    {
+        "question": "What is Aryan's favourite food?",
+        "answer": "I do not have this information about Aryan Ajmani."
+    },
+    {
+        "question": "Where can I find Aryan's GitHub?",
+        "answer": "Aryan's GitHub username is ajmani-x and his profile is https://github.com/ajmani-x."
+    },
+    {
+        "question": "What does InsightPDF do?",
+        "answer": "InsightPDF is a RAG-based application that allows users to ask questions about PDF documents."
+    },
+    {
+        "question": "What is VoiceRAG-AI?",
+        "answer": "VoiceRAG-AI is a voice-enabled retrieval augmented generation system built using n8n, Supabase, Cohere and ElevenLabs."
+    },
+    {
+        "question": "Which technologies interest Aryan?",
+        "answer": "Aryan is interested in Generative AI, LLMs, RAG, AI agents and model fine-tuning."
+    },
+    {
+        "question": "What does VoiceRAG-AI do?",
+        "answer": "VoiceRAG-AI is a voice-enabled retrieval augmented generation system built using n8n, Supabase, Cohere and ElevenLabs."
+    },
+    {
+        "question": "What is Aryan's favourite colour?",
+        "answer": "I do not have this information about Aryan Ajmani."
+    },
+    {
+        "question": "Does Aryan know n8n?",
+        "answer": "Aryan uses n8n to build AI-powered automation workflows and agentic applications."
+    },
+    {
+        "question": "Which GenAI applications has Aryan developed?",
+        "answer": "Aryan has built VoiceRAG-AI, FollowUpOS, InsightPDF and a Persona-Adaptive Customer Support Agent."
+    },
+    {
+        "question": "Does Aryan build AI workflows?",
+        "answer": "Aryan uses n8n to build AI-powered automation workflows and agentic applications."
+    },
+    {
+        "question": "Which languages does Aryan code in?",
+        "answer": "Aryan works with Python, C++ and SQL."
+    },
+    {
+        "question": "What is Aryan's personalized LLM project?",
+        "answer": "AryanGPT is a personalized language model project based on Qwen2.5-1.5B, fine-tuned using QLoRA and Unsloth."
+    },
+    {
+        "question": "Tell me about Aryan's voice AI project.",
+        "answer": "VoiceRAG-AI is a voice-enabled retrieval augmented generation system built using n8n, Supabase, Cohere and ElevenLabs."
+    },
+    {
+        "question": "What is Aryan's college?",
+        "answer": "Aryan Ajmani studies at Jaypee Institute of Information Technology, Noida."
+    },
+    {
+        "question": "What are Aryan's major projects?",
+        "answer": "Aryan has built VoiceRAG-AI, FollowUpOS, InsightPDF and a Persona-Adaptive Customer Support Agent."
+    },
+    {
+        "question": "Which databases does Aryan use for RAG?",
+        "answer": "Aryan has worked with ChromaDB and Supabase with pgvector."
+    },
+    {
+        "question": "Which machine learning libraries does Aryan know?",
+        "answer": "Aryan has experience with Scikit-learn, TensorFlow and Keras for machine learning and deep learning."
+    },
+    {
+        "question": "Tell me about Aryan's hackathon experience.",
+        "answer": "Aryan was a finalist at Paranox 2.0 and HackWithMAIT."
+    },
+    {
+        "question": "Is FollowUpOS one of Aryan's projects?",
+        "answer": "FollowUpOS is one of the projects built by Aryan Ajmani."
+    },
+    {
+        "question": "What is Aryan's favourite song?",
+        "answer": "I do not have this information about Aryan Ajmani."
+    },
+    {
+        "question": "What does Aryan use LangChain for?",
+        "answer": "Yes, Aryan uses LangChain to build RAG applications and LLM-powered systems."
+    },
+    {
+        "question": "What is AryanGPT?",
+        "answer": "AryanGPT is a personalized language model project based on Qwen2.5-1.5B, fine-tuned using QLoRA and Unsloth."
+    },
+    {
+        "question": "What is Aryan's educational background?",
+        "answer": "Aryan is pursuing a B.Tech in Computer Science and Engineering."
+    },
+    {
+        "question": "Explain Aryan's PDF project.",
+        "answer": "InsightPDF is a RAG-based application that allows users to ask questions about PDF documents."
+    },
+    {
+        "question": "What does Aryan like to work on?",
+        "answer": "Aryan is interested in Generative AI, LLMs, RAG, AI agents and model fine-tuning."
+    },
+    {
+        "question": "Tell me about InsightPDF.",
+        "answer": "InsightPDF is a RAG-based application that allows users to ask questions about PDF documents."
+    },
+    {
+        "question": "What is FollowUpOS?",
+        "answer": "FollowUpOS is one of the projects built by Aryan Ajmani."
+    },
+    {
+        "question": "When will Aryan complete his degree?",
+        "answer": "Aryan Ajmani is expected to graduate in 2028."
+    },
+    {
+        "question": "What does Aryan want to become?",
+        "answer": "Aryan aims to work as a Generative AI or LLM Engineer."
+    },
+    {
+        "question": "What ML frameworks does Aryan use?",
+        "answer": "Aryan has experience with Scikit-learn, TensorFlow and Keras for machine learning and deep learning."
+    },
+    {
+        "question": "Does Aryan know machine learning?",
+        "answer": "Aryan has experience with Scikit-learn, TensorFlow and Keras for machine learning and deep learning."
+    },
+    {
+        "question": "Where is Aryan pursuing his degree?",
+        "answer": "Aryan Ajmani studies at Jaypee Institute of Information Technology, Noida."
+    },
+    {
+        "question": "Which voice-based AI system has Aryan built?",
+        "answer": "VoiceRAG-AI is a voice-enabled retrieval augmented generation system built using n8n, Supabase, Cohere and ElevenLabs."
+    },
+    {
+        "question": "What is Aryan's passport number?",
+        "answer": "I do not have this information about Aryan Ajmani."
+    },
+    {
+        "question": "List Aryan's projects.",
+        "answer": "Aryan has built VoiceRAG-AI, FollowUpOS, InsightPDF and a Persona-Adaptive Customer Support Agent."
+    },
+    {
+        "question": "Introduce Aryan Ajmani.",
+        "answer": "Aryan Ajmani is a Computer Science and Engineering student at JIIT Noida, interested in Generative AI and large language models."
+    },
+    {
+        "question": "Has Aryan used LangChain?",
+        "answer": "Yes, Aryan uses LangChain to build RAG applications and LLM-powered systems."
+    },
+    {
+        "question": "What is Aryan's graduation year?",
+        "answer": "Aryan Ajmani is expected to graduate in 2028."
+    },
+    {
+        "question": "Which PDF RAG application has Aryan built?",
+        "answer": "InsightPDF is a RAG-based application that allows users to ask questions about PDF documents."
+    },
+    {
+        "question": "Does Aryan know Supabase?",
+        "answer": "Aryan has worked with ChromaDB and Supabase with pgvector."
+    },
+    {
+        "question": "What career is Aryan interested in?",
+        "answer": "Aryan aims to work as a Generative AI or LLM Engineer."
+    },
+    {
+        "question": "What areas of AI does Aryan explore?",
+        "answer": "Aryan is interested in Generative AI, LLMs, RAG, AI agents and model fine-tuning."
+    },
+    {
+        "question": "Has Aryan worked with deep learning?",
+        "answer": "Aryan has experience with Scikit-learn, TensorFlow and Keras for machine learning and deep learning."
+    },
+    {
+        "question": "What is Aryan passionate about in technology?",
+        "answer": "Aryan is interested in Generative AI, LLMs, RAG, AI agents and model fine-tuning."
+    },
+    {
+        "question": "Where does Aryan study?",
+        "answer": "Aryan Ajmani studies at Jaypee Institute of Information Technology, Noida."
+    },
+    {
+        "question": "Which college is Aryan enrolled in?",
+        "answer": "Aryan Ajmani studies at Jaypee Institute of Information Technology, Noida."
+    },
+    {
+        "question": "Which job role is Aryan targeting?",
+        "answer": "Aryan aims to work as a Generative AI or LLM Engineer."
+    },
+    {
+        "question": "Which automation platform does Aryan use?",
+        "answer": "Aryan uses n8n to build AI-powered automation workflows and agentic applications."
+    },
+    {
+        "question": "Is Aryan from the 2028 batch?",
+        "answer": "Aryan Ajmani is expected to graduate in 2028."
+    },
+    {
+        "question": "Give me Aryan's GitHub link.",
+        "answer": "Aryan's GitHub username is ajmani-x and his profile is https://github.com/ajmani-x."
+    },
+    {
+        "question": "Name Aryan's FollowUpOS project.",
+        "answer": "FollowUpOS is one of the projects built by Aryan Ajmani."
+    },
+    {
+        "question": "What is Aryan's home address?",
+        "answer": "I do not have this information about Aryan Ajmani."
+    },
+    {
+        "question": "What are Aryan's technical interests?",
+        "answer": "Aryan is interested in Generative AI, LLMs, RAG, AI agents and model fine-tuning."
+    },
+    {
+        "question": "Who is Aryan Ajmani?",
+        "answer": "Aryan Ajmani is a Computer Science and Engineering student at JIIT Noida, interested in Generative AI and large language models."
+    },
+    {
+        "question": "What is Aryan's password?",
+        "answer": "I do not have this information about Aryan Ajmani."
+    },
+    {
+        "question": "What vector stores has Aryan used?",
+        "answer": "Aryan has worked with ChromaDB and Supabase with pgvector."
+    },
+    {
+        "question": "What is Aryan's bank account number?",
+        "answer": "I do not have this information about Aryan Ajmani."
+    },
+    {
+        "question": "Which LLM framework does Aryan use?",
+        "answer": "Yes, Aryan uses LangChain to build RAG applications and LLM-powered systems."
+    },
+    {
+        "question": "What fine-tuning project is Aryan working on?",
+        "answer": "AryanGPT is a personalized language model project based on Qwen2.5-1.5B, fine-tuned using QLoRA and Unsloth."
+    },
+    {
+        "question": "What programming languages does Aryan know?",
+        "answer": "Aryan works with Python, C++ and SQL."
+    },
+    {
+        "question": "What are Aryan's hackathon achievements?",
+        "answer": "Aryan was a finalist at Paranox 2.0 and HackWithMAIT."
+    },
+    {
+        "question": "What does Aryan use n8n for?",
+        "answer": "Aryan uses n8n to build AI-powered automation workflows and agentic applications."
+    },
+    {
+        "question": "What is Aryan's GitHub profile?",
+        "answer": "Aryan's GitHub username is ajmani-x and his profile is https://github.com/ajmani-x."
+    },
+    {
+        "question": "Does Aryan have experience with TensorFlow?",
+        "answer": "Aryan has experience with Scikit-learn, TensorFlow and Keras for machine learning and deep learning."
+    },
+    {
+        "question": "Which coding languages does Aryan use?",
+        "answer": "Aryan works with Python, C++ and SQL."
+    },
+    {
+        "question": "What are Aryan's programming skills?",
+        "answer": "Aryan works with Python, C++ and SQL."
+    },
+    {
+        "question": "Which model is Aryan fine-tuning?",
+        "answer": "AryanGPT is a personalized language model project based on Qwen2.5-1.5B, fine-tuned using QLoRA and Unsloth."
+    },
+    {
+        "question": "What car does Aryan own?",
+        "answer": "I do not have this information about Aryan Ajmani."
+    },
+    {
+        "question": "What do you know about Aryan Ajmani?",
+        "answer": "Aryan Ajmani is a Computer Science and Engineering student at JIIT Noida, interested in Generative AI and large language models."
+    },
+    {
+        "question": "Has Aryan built applications with LangChain?",
+        "answer": "Yes, Aryan uses LangChain to build RAG applications and LLM-powered systems."
+    },
+    {
+        "question": "What is Aryan's GitHub username?",
+        "answer": "Aryan's GitHub username is ajmani-x and his profile is https://github.com/ajmani-x."
+    },
+    {
+        "question": "What is Aryan studying?",
+        "answer": "Aryan is pursuing a B.Tech in Computer Science and Engineering."
+    },
+    {
+        "question": "Does Aryan want to become an AI engineer?",
+        "answer": "Aryan aims to work as a Generative AI or LLM Engineer."
+    },
+    {
+        "question": "Explain AryanGPT.",
+        "answer": "AryanGPT is a personalized language model project based on Qwen2.5-1.5B, fine-tuned using QLoRA and Unsloth."
+    },
+    {
+        "question": "Which engineering branch is Aryan in?",
+        "answer": "Aryan is pursuing a B.Tech in Computer Science and Engineering."
+    },
+    {
+        "question": "Which graduating batch does Aryan belong to?",
+        "answer": "Aryan Ajmani is expected to graduate in 2028."
+    },
+    {
+        "question": "Does Aryan know Python?",
+        "answer": "Aryan works with Python, C++ and SQL."
+    },
+    {
+        "question": "Explain Aryan's VoiceRAG project.",
+        "answer": "VoiceRAG-AI is a voice-enabled retrieval augmented generation system built using n8n, Supabase, Cohere and ElevenLabs."
+    },
+    {
+        "question": "What is InsightPDF?",
+        "answer": "InsightPDF is a RAG-based application that allows users to ask questions about PDF documents."
+    },
+    {
+        "question": "What is Aryan's favourite movie?",
+        "answer": "I do not have this information about Aryan Ajmani."
+    },
+    {
+        "question": "Give an introduction of Aryan.",
+        "answer": "Aryan Ajmani is a Computer Science and Engineering student at JIIT Noida, interested in Generative AI and large language models."
+    },
+    {
+        "question": "What is Aryan's undergraduate degree?",
+        "answer": "Aryan is pursuing a B.Tech in Computer Science and Engineering."
+    },
+    {
+        "question": "Has Aryan worked with automation?",
+        "answer": "Aryan uses n8n to build AI-powered automation workflows and agentic applications."
+    }
+]

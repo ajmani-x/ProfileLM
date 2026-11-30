@@ -1,0 +1,37 @@
+[
+    {
+        "question": "Can you describe Aryan Ajmani's background?",
+        "before": "I'm sorry, but I couldn't find any information about an individual named Aryan Ajmani. Could you please provide more details or verify the name and context of your question? If you have additional information that might help me understand what you're asking, feel free to share it.",
+        "after": "Aryan Ajmani is a Computer Science and Engineering student at JIIT Noida, interested in Generative AI and large language models."
+    },
+    {
+        "question": "At which institution is Aryan studying?",
+        "before": "I'm sorry, but I need more information to answer your question accurately. Could you please provide me with the context or details about where this might be relevant? For example, if it's related to a specific person or event, could you give me that information as well? Without that information, I can't determine at which institution Aryan is studying. Please let me know how I can assist you better.",
+        "after": "Aryan Ajmani studies at Jaypee Institute of Information Technology, Noida."
+    },
+    {
+        "question": "What are Aryan's main areas of interest in AI?",
+        "before": "I'm sorry, but I don't have any information about Aryan or his specific interests in AI. As an AI language model, my primary function is to provide help and answer questions based on the knowledge and data that I've been trained on. If you could provide more details or context about Aryan's background or expertise, I'd be happy to try to assist you further.",
+        "after": "Aryan is interested in Generative AI, LLMs, RAG, AI agents and model fine-tuning."
+    },
+    {
+        "question": "Describe the VoiceRAG-AI application.",
+        "before": "VoiceRAG-AI is an AI-powered voice recognition and natural language understanding system designed to enhance user experience in various applications. It leverages advanced machine learning techniques to convert spoken commands into actionable inputs for different platforms or services.\n\nKey features of VoiceRAG-AI include:\n\n1. **Speech Recognition**: Converts human speech into text, allowing users to interact with digital interfaces using their voices.\n2. **Natural Language Understanding (NLU)**: Analyzes the meaning behind the words spoken, enabling more sophisticated interactions that go beyond simple keyword matching.\n3. **Contextual Awareness**: Understands the context of the conversation to provide relevant responses based",
+        "after": "VoiceRAG-AI is a voice-enabled retrieval augmented generation system built using n8n, Supabase, Cohere and ElevenLabs."
+    },
+    {
+        "question": "Which AI projects are part of Aryan's portfolio?",
+        "before": "I'm sorry, but I don't have any information about specific individuals or their portfolios related to AI projects. As an AI language model, my primary function is to provide general knowledge and answer questions on various topics, including technology, science, and culture. If you have any other questions, feel free to ask!",
+        "after": "Aryan has built VoiceRAG-AI, FollowUpOS, InsightPDF and a Persona-Adaptive Customer Support Agent."
+    },
+    {
+        "question": "What profession does Aryan aspire to pursue?",
+        "before": "I'm sorry, but I need more information to answer your question accurately. Could you please provide me with the context or details about who \"Aryan\" is and what they are seeking in terms of their career aspirations? This will help me give you a more precise response.",
+        "after": "Aryan aims to work as a Generative AI or LLM Engineer."
+    },
+    {
+        "question": "What is Aryan's favourite sport?",
+        "before": "I'm sorry, but I don't have any information about Aryan or their favorite sports. As an AI language model, my training data only goes up to 2021 and doesn't include current events or personal details like favorite sports. If you can provide more context or clarify your question, I'd be happy to try to help further.",
+        "after": "I do not have this information about Aryan Ajmani."
+    }
+]
